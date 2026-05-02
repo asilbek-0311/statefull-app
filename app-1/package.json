@@ -1,0 +1,8 @@
+{
+  "name": "app-1",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  }
+}
